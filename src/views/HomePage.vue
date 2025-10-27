@@ -37,6 +37,11 @@
       </div>
     </div>
 
+    <!-- 新增：版权信息 -->
+    <div class="copyright">
+      贡献者：研发中心冯吉荣
+    </div>
+
     <!-- 下部展示区域（占比9/10） -->
     <div class="content-container">
       <router-view /> <!-- 子页面在这里渲染 -->
@@ -146,5 +151,11 @@ export default {
   flex: 9.5; /* 占9份 */
   overflow: auto; /* 内容超出时滚动 */
   padding: 20px;
+}
+.copyright {
+  text-align: right; /* 文本右对齐 */
+  margin: 20px 20px 0 0; /* 右边距20px，顶部距20px */
+  color: #666;
+  font-size: 14px;
 }
 </style>
